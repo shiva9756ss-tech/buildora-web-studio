@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --primary: #2563EB;
+}
+
+/* small utility for fade-up animation */
+.fade-up{
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.fade-up.in-view{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* simple focus outline */
+:focus{
+  outline: 3px solid rgba(37,99,235,0.15);
+  outline-offset: 2px;
+}
+
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
